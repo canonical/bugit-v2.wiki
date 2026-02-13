@@ -1,5 +1,3 @@
-# User Guide
-
 Bugit is a TUI (Terminal user interface) bug reporting tool specifically designed to work with [checkbox](https://github.com/canonical/checkbox). **This guide will assume the user knows how to use checkbox to run test plans.**
 
 ## CLI options
