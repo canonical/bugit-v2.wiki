@@ -107,3 +107,10 @@ After you relaunch bugit, all the auto-save files will be listed first before th
 
 Click on any of the auto-save buttons to jump to the editor with the data from that save.
 
+## Special: Local Submitter
+
+In v0.2.10, the `bugit.bugit-v2 local` command was added to allow users to save bug reports to a local tar.xz file. This is useful when the device you are testing cannot connect to the internet or Jira/Launchpad isn't reachable. 
+
+To use this, run `sudo bugit.bugit-v2 local`. The entire bug creation sequence is exactly the same as Jira and Launchpad, except at the very end where bugit reports that it has finished, a path to the tar.xz file is shown instead of a URL. 
+
+Once you have the tar.xz file, you can submit it to Jira or Launchpad with `bugit.submit jira /path/to/your/file` or `bugit.submit lp /path/to/your/file`. This command is fully automatic, taking you straight to the submission progress page that would normally appear at the very end of a bug creation sequence. 
